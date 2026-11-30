@@ -1,8 +1,7 @@
 {
-  "versionCode": 438,
-  "versionName": "6.89.9",
+  "versionCode": 0,
   "force": false,
-  "message": "更新说明：修复开屏版本核对（断网不再卡登录页）、分类20/25 恢复引擎优先、新增分类36/37、设置页新增开源代码许可",
-  "url": "https://pan.xunlei.com/s/VP6AerzhsQFjzQFP48HvLSZdA1?pwd=q7jb#",
-  "notice": "更新啦~\n1:修复开屏版本核对，断网也能进\n2:分类20/25 恢复原本引擎优先流程\n3:新增分类36（6.79分类11原链 2391）、分类37（6.79分类4原链 7879）\n4:设置页新增「开源代码许可」（GPL-2.0 / 第三方组件 / 源码获取）\n5:模块加载兼容性修复"
+  "message": "",
+  "url": "",
+  "notice": ""
 }
